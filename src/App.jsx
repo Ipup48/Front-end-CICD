@@ -472,7 +472,7 @@ export default function App() {
                   className={`w-full py-3 rounded-xl font-semibold text-sm flex items-center justify-center gap-2 shadow-md transition active:scale-[0.98] ${
                     requested
                       ? 'bg-emerald-600 hover:bg-emerald-700 text-white'
-                      : 'bg-blue-600 hover:bg-blue-700 text-white'
+                      : 'bg-red-600 hover:bg-blue-700 text-white'
                   }`}
                 >
                   {requested ? (
@@ -483,7 +483,7 @@ export default function App() {
                   ) : (
                     <>
                       <Bus className="w-4 h-4" />
-                      เรียกรถที่ {origin}
+                      เรียกรถรางที่ {origin}
                     </>
                   )}
                 </button>
